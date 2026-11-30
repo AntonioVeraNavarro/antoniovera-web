@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Página no encontrada - 404</title>
+
+    <style>
+        body {
+            background: linear-gradient(120deg, #d0def5 0%, #cde1f8 100%);
+            /*background: linear-gradient(120deg, #18141c 0%, #233554 100%);*/
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            color: #fff;
+            padding-left: 3rem;
+            padding-right: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            /* El footer se mantiene abajo con flex y margin-top:auto en footer */
+            height: 100vh;
+            transition: all 0.3s ease;
+        }
+        
+        .main-content {
+            max-width: 700px;
+            margin: 3rem auto;
+            background: #d0e6fa;
+            color: #233554;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 8px 32px 0 rgba(24, 20, 28, 0.10);
+            transition: all 0.3s ease;
+        }
+        .h1 {
+            font-size: 4rem;
+            color: #233554;
+            margin-top: 0;
+            margin-bottom: 0.5em;
+            text-align: center;
+        }
+        #buttons {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+        .contact-button {
+            background: #233554;
+            color: #fff;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: background 0.2s, transform 0.2s;
+        }
+        .contact-button:hover {
+            background: #233f6e;
+            transform: scale(1.05);
+        }
+        .contact-button:active {
+            background: #233f6e;
+            transform: scale(0.95);
+        }
+        
+        
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 1rem 0;
+            font-size: 0.8rem;
+            color: #233554;
+        }
+        footer a {
+            color: #233554;
+            text-decoration: underline;
+        }
+        @media (max-width: 500px) {
+            body {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+        }
+        @media (max-width: 330px) {
+            .main-content {
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="main-content">
+        <h1 class="h1">404</h1>
+        <h2>Página no encontrada</h2>
+        <p>Lo sentimos, la página que buscas no existe o ha sido movida.<br>
+        Si crees que esto es un error, puedes volver al inicio o contactar con el administrador.</p>
+        <div id="buttons">
+            
+            <a href="https://antoniovera.es">
+                <button class="contact-button">Volver a la página de inicio</button>
+            </a>
+            <a href="https://antoniovera.es/contacto">
+                <button class="contact-button" id="second-button">Contacto</button>
+            </a>
+        </div>
+    </main>
+    <footer>
+        <p>©2025 <a href="https://antoniovera.es"> antoniovera.es</a></p>
+    </footer>
+</body>
+</html>

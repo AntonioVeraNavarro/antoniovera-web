@@ -1,0 +1,228 @@
+.main-content {
+    max-width: auto;
+    margin: 3rem 2rem 3rem 2rem;
+    background: #d0e6fa;
+    color: #233554;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(24, 20, 28, 0.10);
+}
+.main-content h1 {
+    font-size: 3.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.main-buttons-container button {
+    background: #233554;
+    color: #fff;
+    border: none;
+    padding: 0.45rem 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: background 0.2s, transform 0.2s;
+    
+}
+.main-buttons-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.main-buttons-container a {
+    text-decoration: none;
+}
+.main-buttons-container button:hover {
+    background: #233f6e;
+    transform: scale(1.05);
+}
+
+.main-buttons-container button:active {
+    background: #233f6e;
+    transform: scale(0.95);
+}
+
+.in-text {
+    width: fit-content;
+    background: #e3f0ff;
+    color: #233554;
+    border-radius: 16px;
+    padding: 1rem;
+    box-shadow: 0 8px 32px 0 rgba(24, 20, 28, 0.10);
+    font-size: 1.2rem;
+}
+
+.in-text2 {
+    width: fit-content;
+    background: #233554;
+    color: #e3e3e3;
+    border-radius: 16px;
+    padding: 1rem;
+    box-shadow: 0 8px 32px 0 rgba(24, 20, 28, 0.10);
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.github-svg-button {
+  fill: #fff; 
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+.linkedin-svg-button {
+  fill: #fff; 
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+.github-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+.linkedin-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+/* Responsive: menos de 500px */
+@media (max-width: 500px) {
+  .main-content {
+    margin: 0.4rem;
+    padding: 1rem;
+  }
+  .in-text {
+    width: fit-content;
+    padding: 1rem;
+    font-size: 1rem;
+  }
+  .main-content h1,
+  .in-text h1 { 
+    font-size: 2rem;
+  }
+  .main-content h2 {
+    font-size: 1.15rem;
+  }
+  .main-buttons-container button{
+    font-size: 1.2rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .github-svg-button {
+    width: 20px;
+    height: 20px;
+  }
+  header {
+    flex-direction:row;
+    align-items: stretch;
+    padding: 0.5rem;
+    text-align: center;
+  }
+  header .home {
+    font-size: 1.2rem;
+  }
+  .header-links {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 350px) {
+  header .home {
+    font-size: 1rem;
+  }
+  .header-links {
+    font-size: 0.8rem;
+  }
+}
+
+.main-content,
+.in-text,
+header .home,
+.header-links,
+.contact-button,
+.home,
+.main-buttons-container button {
+  transition: all 0.5s ease;
+}
+h1, h2 {
+    transition: all 0.2s ease;
+}
+
+
+@media (min-width: 501px) and (max-width: 650px) {
+  .main-content {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  .in-text {
+    width: fit-content;
+    padding: 1.2rem;
+    font-size: 1.1rem;
+  }
+  .main-content h1,
+  .in-text h1 {
+    font-size: 2.3rem;
+  }
+  .main-content h2 {
+    font-size: 1.25rem;
+  }
+  .main-buttons-container button{
+    font-size: 1.25rem;
+    padding: 0.4rem 1rem;
+  }
+  .github-svg-button {
+    width: 22px;
+    height: 22px;
+  }
+  header {
+    flex-direction: row;
+    align-items: stretch;
+    padding: 0.7rem;
+    text-align: center;
+  }
+  header .home {
+    font-size: 1.3rem;
+  }
+  .header-links {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 800px) {
+  .main-content {
+    margin: 1.5rem;
+    padding: 2rem;
+  }
+  .in-text {
+    width: fit-content;
+    padding: 1.5rem;
+    font-size: 1.18rem;
+  }
+  .main-content h1,
+  .in-text h1 {
+    font-size: 2.6rem;
+  }
+  .main-content h2 {
+    font-size: 1.35rem;
+  }
+  .main-buttons-container button{
+    font-size: 1.3rem;
+    padding: 0.5rem 1.2rem;
+  }
+  .github-svg-button {
+    width: 24px;
+    height: 24px;
+  }
+  header {
+    flex-direction: row;
+    align-items: stretch;
+    padding: 1rem;
+    text-align: center;
+  }
+  header .home {
+    font-size: 1.4rem;
+  }
+  .header-links {
+    font-size: 1.08rem;
+  }
+}
